@@ -1,0 +1,448 @@
+﻿incident_key,report_id,report_version,reporting_entity,company,operating_entity,date,driver_operator_type,crash_with,sv_pre_crash_movement,robotaxi_stopped,highest_injury,injury,roadway_type,lighting,posted_speed_limit_mph,exit_window
+07df46993d3d218,30412-3084,2,Cruise LLC,Cruise,Cruise LLC,2022-06,Remote (Commercial / Test),Passenger Car,Making Left Turn,0,Minor,1,Intersection,Dark - Lighted,25.0,outside
+1a8f11b1e58e6e7,30412-3281,2,Cruise LLC,Cruise,Cruise LLC,2022-06,In-Vehicle and Remote (Commercial / Test),Non-Motorist: Cyclist,Proceeding Straight,0,Minor,1,Street,Daylight,25.0,outside
+9d481ed6b4babd7,30412-3080,2,Cruise LLC,Cruise,Cruise LLC,2022-06,In-Vehicle and Remote (Commercial / Test),Non-Motorist: Pedestrian,"Other, see Narrative",0,Unknown,0,Street,Dark - Lighted,25.0,outside
+729291cbc185f73,30270-3255,2,Waymo LLC,Waymo,Waymo LLC,2022-06,In-Vehicle (Commercial / Test),"Other, see Narrative",Proceeding Straight,0,No Injuries Reported,0,Parking Lot,Daylight,25.0,outside
+8c56b788577d262,30270-3655,1,Waymo LLC,Waymo,Waymo LLC,2022-06,In-Vehicle (Commercial / Test),"Other, see Narrative","Other, see Narrative",0,Minor,1,Intersection,Daylight,35.0,outside
+9c542b98eb35e88,30270-3435,1,Waymo LLC,Waymo,Waymo LLC,2022-06,In-Vehicle (Commercial / Test),Pickup Truck,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,outside
+e6e94b9e10d5c39,30270-3437,1,Waymo LLC,Waymo,Waymo LLC,2022-06,In-Vehicle (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,outside
+57e9040c5de3c46,30610-3072,2,"Zoox, Inc.",Zoox,Zoox,2022-06,In-Vehicle (Commercial / Test),Non-Motorist: Other,Proceeding Straight,0,Moderate,1,Intersection,Daylight,25.0,outside
+898ecff58636c86,30610-3320,1,"Zoox, Inc.",Zoox,Zoox Inc.,2022-06,In-Vehicle (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,25.0,outside
+0585384b4e974df,30412-3580,1,Cruise LLC,Cruise,Cruise LLC,2022-07,Remote (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,outside
+80f5e3334587177,30412-3581,1,Cruise LLC,Cruise,Cruise LLC,2022-07,Remote (Commercial / Test),SUV,Proceeding Straight,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,outside
+840c1edd23883ed,30412-3584,1,Cruise LLC,Cruise,Cruise LLC,2022-07,Remote (Commercial / Test),"Other, see Narrative",Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,outside
+de1e4b6864f40ef,30412-3582,1,Cruise LLC,Cruise,Cruise LLC,2022-07,Remote (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Street,Dark - Lighted,25.0,outside
+0899b0a38f084ba,30270-3323,2,Waymo LLC,Waymo,Waymo LLC,2022-07,In-Vehicle (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Intersection,Daylight,25.0,outside
+192521d01c49ce2,30270-3635,1,Waymo LLC,Waymo,Waymo LLC,2022-07,In-Vehicle (Commercial / Test),Passenger Car,Making Left Turn,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,outside
+77b0e0470ca0a8a,30270-3628,1,Waymo LLC,Waymo,Waymo LLC,2022-07,In-Vehicle (Commercial / Test),Passenger Car,Stopped,1,Minor,1,Intersection,Daylight,30.0,outside
+7f5142da0d24ab5,30270-3633,1,Waymo LLC,Waymo,Waymo LLc,2022-07,In-Vehicle (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Street,Dark - Lighted,35.0,outside
+f9f2c224be8a261,30270-3625,1,Waymo LLC,Waymo,Waymo LLC,2022-07,In-Vehicle (Commercial / Test),Van,Stopped,1,No Injuries Reported,0,Parking Lot,Daylight,15.0,outside
+6cbdeb64bd4bc64,30610-3508,2,"Zoox, Inc.",Zoox,Zoox,2022-07,In-Vehicle (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Intersection,Daylight,25.0,outside
+35e10a085af7d4b,30412-3801,1,Cruise LLC,Cruise,Cruise LLC,2022-08,In-Vehicle and Remote (Commercial / Test),Passenger Car,"Other, see Narrative",0,No Injuries Reported,0,Street,Daylight,25.0,outside
+d827a618d04f24a,30412-3806,1,Cruise LLC,Cruise,Cruise LLC,2022-08,In-Vehicle and Remote (Commercial / Test),Passenger Car,Stopped,1,Minor,1,Street,Dark - Lighted,25.0,outside
+72c8ad256e6283a,30270-3842,1,Waymo LLC,Waymo,Waymo LLC,2022-08,,SUV,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,outside
+9be5431de5dfbd1,30270-3595,2,Waymo LLC,Waymo,Waymo LLC,2022-08,In-Vehicle (Commercial / Test),SUV,Proceeding Straight,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,outside
+ca8c63af9d4185b,30270-3844,1,Waymo LLC,Waymo,Waymo LLC,2022-08,In-Vehicle (Commercial / Test),SUV,Proceeding Straight,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,outside
+e0563b63e1a8347,30270-3843,1,Waymo LLC,Waymo,Waymo LLC,2022-08,In-Vehicle (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,outside
+f4d487ba374fe26,30270-3852,1,Waymo LLC,Waymo,Waymo LLC,2022-08,In-Vehicle (Commercial / Test),Van,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,outside
+a3037ba8b0702a4,30610-3751,1,"Zoox, Inc.",Zoox,Zoox Inc.,2022-08,In-Vehicle (Commercial / Test),Van,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,outside
+62c1ea636449cfd,30412-3978,3,Cruise LLC,Cruise,Cruise LLC,2022-09,Remote (Commercial / Test),Passenger Car,"Other, see Narrative",0,No Injuries Reported,0,Street,Dark - Lighted,25.0,pre
+7dc63f84ed3a0fb,30412-3748,3,Cruise LLC,Cruise,Cruise LLC,2022-09,In-Vehicle and Remote (Commercial / Test),Motorcycle,Proceeding Straight,0,Minor,1,Street,Daylight,25.0,pre
+608483a735c3efb,30270-4073,1,Waymo LLC,Waymo,Waymo LLC,2022-09,In-Vehicle (Commercial / Test),SUV,Stopped,1,No Injuries Reported,0,Intersection,Dawn / Dusk,25.0,pre
+ef640dbe91eb562,30270-4051,1,Waymo LLC,Waymo,Waymo LLC,2022-09,In-Vehicle (Commercial / Test),Pickup Truck,Stopped,1,No Injuries Reported,0,Intersection,Daylight,5.0,pre
+fa194d70fbd9972,30270-4072,1,Waymo LLC,Waymo,Waymo LLC,2022-09,In-Vehicle (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,pre
+1e802a0a2cb0266,30610-3752,2,"Zoox, Inc.",Zoox,Zoox,2022-09,In-Vehicle (Commercial / Test),Non-Motorist: Cyclist,"Other, see Narrative",0,No Injuries Reported,0,Street,Daylight,,pre
+27528ff2c99e583,30270-4274,1,Waymo LLC,Waymo,Waymo LLC,2022-10,In-Vehicle (Commercial / Test),"Other, see Narrative",Making Right Turn,0,No Injuries Reported,0,Intersection,Daylight,15.0,pre
+ee7410fb0a17f2e,30610-4215,1,"Zoox, Inc.",Zoox,Zoox,2022-10,In-Vehicle (Commercial / Test),Van,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,pre
+ff1fb0799a4f9e8,30610-4217,1,"Zoox, Inc.",Zoox,Zoox,2022-10,In-Vehicle (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Intersection,Daylight,25.0,pre
+439627d9d2569d4,30270-4482,1,Waymo LLC,Waymo,Waymo LLC,2022-11,In-Vehicle and Remote (Commercial / Test),SUV,Backing,0,No Injuries Reported,0,Street,Daylight,25.0,pre
+5628c7d47cd45e9,30270-4485,1,Waymo LLC,Waymo,Waymo LLC,2022-11,In-Vehicle (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,pre
+3af30c276bb69b3,30610-4385,1,"Zoox, Inc.",Zoox,Zoox Inc.,2022-11,In-Vehicle (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Street,Dark - Lighted,25.0,pre
+7f8f08e31baa51a,30610-4383,1,"Zoox, Inc.",Zoox,Zoox Inc.,2022-11,In-Vehicle (Commercial / Test),Van,Stopped,1,No Injuries Reported,0,Street,Daylight,30.0,pre
+cd46839f7e32cc9,30610-4362,1,"Zoox, Inc.",Zoox,Zoox Inc.,2022-11,In-Vehicle (Commercial / Test),Passenger Car,Making Left Turn,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,pre
+3b559d83bff3844,30412-4511,2,Cruise LLC,Cruise,Cruise LLC,2022-12,Remote (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,pre
+8bfa1a0f855252b,30412-4642,1,Cruise LLC,Cruise,Cruise LLC,2022-12,Remote (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Street,Dark - Lighted,25.0,pre
+99108ea3e1b8746,30412-4540,2,Cruise LLC,Cruise,Cruise LLC,2022-12,In-Vehicle and Remote (Commercial / Test),Passenger Car,Proceeding Straight,0,Unknown,0,Street,Daylight,25.0,pre
+c65deb7d73ffd40,30412-4640,1,Cruise LLC,Cruise,Cruise LLC,2022-12,Remote (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Street,Dark - Lighted,25.0,pre
+384e51a74ec101e,30270-4505,2,Waymo LLC,Waymo,Waymo LLC,2022-12,In-Vehicle (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,30.0,pre
+9d43f7feeb9350e,30270-4707,1,Waymo LLC,Waymo,Waymo LLC,2022-12,In-Vehicle (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Daylight,30.0,pre
+bd4f1d59062450f,30270-4706,1,Waymo LLC,Waymo,Waymo LLC,2022-12,In-Vehicle (Commercial / Test),SUV,Stopped,1,No Injuries Reported,0,Intersection,Dawn / Dusk,25.0,pre
+f055ebc4395a187,30270-4710,1,Waymo LLC,Waymo,Waymo LLC,2022-12,In-Vehicle (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,30.0,pre
+5bb5073dab94bae,30270-4881,1,Waymo LLC,Waymo,Waymo LLC,2023-01,,Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Intersection,Daylight,35.0,pre
+e3735a4436407e9,30610-4815,1,"Zoox, Inc.",Zoox,Zoox,2023-01,In-Vehicle (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Street,Dark - Lighted,25.0,pre
+1348f20bffe6753,30412-4829,2,Cruise LLC,Cruise,Cruise LLC,2023-02,Remote (Commercial / Test),Van,Proceeding Straight,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,pre
+1554418482f70b1,30412-5035,1,Cruise LLC,Cruise,Cruise LLC,2023-02,Remote (Commercial / Test),Heavy Truck,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,pre
+e67b7f9cd19c53f,30412-5036,1,Cruise LLC,Cruise,Cruise LLC,2023-02,Remote (Commercial / Test),Van,Merging,0,No Injuries Reported,0,Street,Dark - Lighted,25.0,pre
+0d228d5bcb790d2,30270-5085,2,Waymo LLC,Waymo,Waymo LLC,2023-02,,Heavy Truck,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,pre
+2cf58371e227f1a,30270-5081,1,Waymo LLC,Waymo,Waymo LLC,2023-02,,Other Fixed Object,Proceeding Straight,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,pre
+444d16299c00b0b,30270-5083,1,Waymo LLC,Waymo,Waymo LLC,2023-02,,Passenger Car,Making Left Turn,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,pre
+756c45604ba8bbd,30610-4993,2,"Zoox, Inc.",Zoox,Zoox,2023-02,In-Vehicle (Commercial / Test),Passenger Car,Making Right Turn,0,No Injuries Reported,0,Intersection,Daylight,25.0,pre
+c2fb3fca34e403b,30610-4994,2,"Zoox, Inc.",Zoox,Zoox,2023-02,In-Vehicle (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,pre
+f3593eb7f389b3f,30610-4995,2,"Zoox, Inc.",Zoox,Zoox,2023-02,In-Vehicle (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,pre
+0bdcd0947a69992,30412-5242,1,Cruise LLC,Cruise,Cruise LLC,2023-03,Remote (Commercial / Test),"Other, see Narrative",Proceeding Straight,0,No Injuries Reported,0,Street,Dark - Lighted,25.0,pre
+3349adfc6b67eb6,30412-5140,2,Cruise LLC,Cruise,Cruise LLC,2023-03,Remote (Commercial / Test),Bus,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,20.0,pre
+4c753d1707263d0,30412-5136,2,Cruise LLC,Cruise,Cruise LLC,2023-03,Remote (Commercial / Test),"Other, see Narrative",Proceeding Straight,0,No Injuries Reported,0,Street,Dark - Lighted,20.0,pre
+5f84ecec46032ea,30412-5241,1,Cruise LLC,Cruise,Cruise LLC,2023-03,Remote (Commercial / Test),"Other, see Narrative",Proceeding Straight,0,No Injuries Reported,0,Street,Dark - Lighted,25.0,pre
+623cbe4cd511622,30412-4960,2,Cruise LLC,Cruise,Cruise LLC,2023-03,Remote (Commercial / Test),Passenger Car,Making Left Turn,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,pre
+88ecabe6fd44430,30412-5229,1,Cruise LLC,Cruise,Cruise LLC,2023-03,Remote (Commercial / Test),Heavy Truck,Proceeding Straight,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,pre
+bdb5ec9360c174d,30412-5240,1,Cruise LLC,Cruise,Cruise LLC,2023-03,Remote (Commercial / Test),Heavy Truck,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,pre
+ce612b3607697d1,30412-5101,2,Cruise LLC,Cruise,Cruise LLC,2023-03,Remote (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,pre
+ee4ac7ef4aac9d9,30412-5243,1,Cruise LLC,Cruise,Cruise LLC,2023-03,Remote (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,30.0,pre
+188a9149e534fe8,30270-5320,1,Waymo LLC,Waymo,Waymo LLC,2023-03,In-Vehicle (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,pre
+78d780d1f36e0c3,30270-5318,1,Waymo LLC,Waymo,Waymo LLC,2023-03,,Other Fixed Object,Entering Traffic,0,No Injuries Reported,0,Parking Lot,Dark - Lighted,15.0,pre
+a1cffff2c58a4a7,30270-5114,2,Waymo LLC,Waymo,Waymo LLC,2023-03,,"Other, see Narrative",Proceeding Straight,0,No Injuries Reported,0,Street,Dark - Lighted,35.0,pre
+e994365318af0a9,30270-5323,1,Waymo LLC,Waymo,Waymo LLC,2023-03,In-Vehicle (Commercial / Test),Passenger Car,Changing Lanes,0,No Injuries Reported,0,Intersection,Daylight,35.0,pre
+07bb2ce18fb1861,30412-5459,1,Cruise LLC,Cruise,Cruise LLC,2023-04,Remote (Commercial / Test),"Other, see Narrative",Proceeding Straight,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,pre
+4878736008532f6,30412-5458,1,Cruise LLC,Cruise,Cruise LLC,2023-04,Remote (Commercial / Test),SUV,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,pre
+5b9c3b0562e5b31,30412-5461,1,Cruise LLC,Cruise,Cruise LLC,2023-04,Remote (Commercial / Test),Passenger Car,Making Right Turn,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,pre
+e856cba9a39d8d1,30412-5220,2,Cruise LLC,Cruise,Cruise LLC,2023-04,Remote (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,pre
+fdf7cea0641af7a,30412-5460,1,Cruise LLC,Cruise,Cruise LLC,2023-04,Remote (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,pre
+16261e64b50feb6,30270-5584,1,Waymo LLC,Waymo,Waymo LLC,2023-04,In-Vehicle (Commercial / Test),SUV,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,15.0,pre
+6fdb3294838ba48,30270-5593,1,Waymo LLC,Waymo,Waymo LLC,2023-04,,SUV,Parked,1,No Injuries Reported,0,Intersection,Daylight,25.0,pre
+7855eea3f17e0f0,30270-5208,2,Waymo LLC,Waymo,Waymo LLC,2023-04,,Heavy Truck,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,pre
+90144b3b43ae60a,30270-5202,2,Waymo LLC,Waymo,Waymo LLC,2023-04,In-Vehicle (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,pre
+fe051bc946e7741,30270-5592,1,Waymo LLC,Waymo,Waymo LLC,2023-04,,SUV,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,pre
+e8e2e51ebce016a,30610-5232,2,"Zoox, Inc.",Zoox,Zoox,2023-04,In-Vehicle (Commercial / Test),"Other, see Narrative",Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,pre
+20699d65c5c18d0,30412-5422,3,Cruise LLC,Cruise,Cruise LLC,2023-05,In-Vehicle and Remote (Commercial / Test),Other Fixed Object,Making Left Turn,0,Minor,1,Intersection,Dark - Lighted,30.0,pre
+34e9268c40d9f69,30412-5624,1,Cruise LLC,Cruise,Cruise LLC,2023-05,Remote (Commercial / Test),Passenger Car,Proceeding Straight,0,Minor,1,Street,Dark - Lighted,25.0,pre
+6da6905b2ae0d06,30412-5697,1,Cruise LLC,Cruise,Cruise LLC,2023-05,Remote (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Street,Dark - Lighted,25.0,pre
+eba897229a84611,30412-5430,2,Cruise LLC,Cruise,Cruise LLC,2023-05,Remote (Commercial / Test),"Other, see Narrative",Proceeding Straight,0,Minor,1,Intersection,Daylight,25.0,pre
+0ea292ae35cf3cd,30792-5565,1,WeRide Corp,Other,WeRide,2023-05,In-Vehicle (Commercial / Test),Non-Motorist: Cyclist,Stopped,1,No Injuries Reported,0,Street,Daylight,20.0,pre
+82fb19eb82e5406,30270-5456,2,Waymo LLC,Waymo,Waymo LLC,2023-05,,Non-Motorist: Cyclist,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,pre
+84e175a3c826442,30270-5429,2,Waymo LLC,Waymo,Waymo LLC,2023-05,In-Vehicle (Commercial / Test),SUV,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,25.0,pre
+b4a4e4318698eb8,30270-5758,1,Waymo LLC,Waymo,Waymo LLC,2023-05,,Passenger Car,Parking Maneuver,0,No Injuries Reported,0,Street,Dark - Lighted,20.0,pre
+e7bf60f9e5a76ca,30270-5762,1,Waymo LLC,Waymo,Waymo LLC,2023-05,In-Vehicle (Commercial / Test),Animal,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,25.0,pre
+820ae1b8f89c22d,30610-5716,1,"Zoox, Inc.",Zoox,"Zoox, Inc",2023-05,In-Vehicle (Commercial / Test),SUV,Proceeding Straight,0,Minor,1,Street,Daylight,25.0,pre
+0b01b063261158e,30412-5831,1,Cruise LLC,Cruise,Cruise LLC,2023-06,Remote (Commercial / Test),"Other, see Narrative",Proceeding Straight,0,No Injuries Reported,0,Street,Dark - Lighted,25.0,pre
+6640153aa3063d5,30412-5832,1,Cruise LLC,Cruise,Cruise LLC,2023-06,Remote (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Street,Dark - Lighted,25.0,pre
+a077d6a8e677ac0,30412-5799,1,Cruise LLC,Cruise,Cruise LLC,2023-06,Remote (Commercial / Test),"Other, see Narrative",Proceeding Straight,0,No Injuries Reported,0,Street,Dark - Lighted,25.0,pre
+d9ef2eb5a3957bb,30412-5782,1,Cruise LLC,Cruise,Cruise LLC,2023-06,Remote (Commercial / Test),"Other, see Narrative",Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,25.0,pre
+dd2b2de3e21074d,30412-5687,2,Cruise LLC,Cruise,Cruise LLC,2023-06,Remote (Commercial / Test),Van,Stopped,1,Unknown,0,Intersection,Dark - Lighted,25.0,pre
+e0191bd1f8c9e7e,30412-5828,1,Cruise LLC,Cruise,Cruise LLC,2023-06,Remote (Commercial / Test),SUV,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,pre
+e77696cb7c077c5,30412-5833,1,Cruise LLC,Cruise,Cruise LLC,2023-06,Remote (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Street,Dark - Lighted,25.0,pre
+a497d4cb2c09cee,33495-6720,1,Apollo Autonomous Driving USA,Other,Apollo Autonomous Driving USA,2023-06,In-Vehicle (Commercial / Test),Non-Motorist: Other,Proceeding Straight,0,No Injuries Reported,0,Intersection,Daylight,25.0,pre
+18a2469ec1e6c36,30270-5958,1,Waymo LLC,Waymo,Waymo LLC,2023-06,,Passenger Car,Parked,1,No Injuries Reported,0,Street,Daylight,25.0,pre
+90198f7d6c26cf7,30270-5961,1,Waymo LLC,Waymo,Waymo LLC,2023-06,,Pickup Truck,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,pre
+92014d3d08a5b38,30270-5960,1,Waymo LLC,Waymo,Waymo LLC,2023-06,,Pickup Truck,Parked,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,pre
+e25dd6e0c11c934,30270-5957,1,Waymo LLC,Waymo,Waymo LLC,2023-06,,Van,Stopped,1,No Injuries Reported,0,Parking Lot,Daylight,15.0,pre
+ed409718b1d4e24,30270-5959,1,Waymo LLC,Waymo,Waymo LLC,2023-06,,Passenger Car,Making Left Turn,0,No Injuries Reported,0,Intersection,Daylight,30.0,pre
+0c8da6d17337ae5,30412-6039,2,Cruise LLC,Cruise,Cruise LLC,2023-07,Remote (Commercial / Test),SUV,Proceeding Straight,0,No Injuries Reported,0,Street,Dark - Lighted,25.0,pre
+0cc9d9a746d8ae5,30412-5982,2,Cruise LLC,Cruise,Cruise LLC,2023-07,Remote (Commercial / Test),Passenger Car,Stopped,1,Unknown,0,Intersection,Daylight,25.0,pre
+11b1d6ea16682dc,30412-6044,1,Cruise LLC,Cruise,Cruise LLC,2023-07,Remote (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,pre
+2b45b757c05a1e4,30412-6037,1,Cruise LLC,Cruise,Cruise LLC,2023-07,Remote (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Street,Dark - Lighted,25.0,pre
+38c4b32541f4122,30412-6040,1,Cruise LLC,Cruise,Cruise LLC,2023-07,Remote (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Street,Dark - Lighted,25.0,pre
+71e0dfa7bd9967b,30412-6041,1,Cruise LLC,Cruise,Cruise LLC,2023-07,Remote (Commercial / Test),"Other, see Narrative",Backing,0,No Injuries Reported,0,Street,Daylight,25.0,pre
+76e9788e6cbf5dc,30412-6038,1,Cruise LLC,Cruise,Cruise LLC,2023-07,Remote (Commercial / Test),Heavy Truck,Stopped,1,No Injuries Reported,0,Street,Dark - Not Lighted,25.0,pre
+86b4543603ad8af,30412-6042,1,Cruise LLC,Cruise,Cruise LLC,2023-07,Remote (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,pre
+8a177e450e8774c,30412-6006,1,Cruise LLC,Cruise,Cruise LLC,2023-07,Remote (Commercial / Test),Pickup Truck,"Other, see Narrative",0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,pre
+919102c28fff2ca,30412-5993,1,Cruise LLC,Cruise,Cruise LLC,2023-07,Remote (Commercial / Test),SUV,Proceeding Straight,0,No Injuries Reported,0,Intersection,Daylight,25.0,pre
+b371438c0da79a5,30412-5968,1,Cruise LLC,Cruise,Cruise LLC,2023-07,Remote (Commercial / Test),SUV,Proceeding Straight,0,Minor,1,Intersection,Dark - Lighted,25.0,pre
+c4edae09c5eac62,30412-5848,1,Cruise LLC,Cruise,Cruise LLC,2023-07,Remote (Commercial / Test),Pickup Truck,Proceeding Straight,0,No Injuries Reported,0,Street,Dark - Lighted,25.0,pre
+d882789ee7a4ca1,30412-5981,1,Cruise LLC,Cruise,Cruise LLC,2023-07,Remote (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,pre
+112c82a378bbe3f,30270-5998,1,Waymo LLC,Waymo,Waymo LLC,2023-07,In-Vehicle (Commercial / Test),Pickup Truck,"Other, see Narrative",0,No Injuries Reported,0,Intersection,Daylight,25.0,pre
+53f90b378293caf,30270-6133,1,Waymo LLC,Waymo,Waymo LLC,2023-07,,SUV,Backing,0,No Injuries Reported,0,Street,Daylight,25.0,pre
+9e74529d3141c94,30270-6130,1,Waymo LLC,Waymo,Waymo LLC,2023-07,In-Vehicle (Commercial / Test),SUV,Making Right Turn,0,No Injuries Reported,0,Intersection,Daylight,25.0,pre
+ca841a9f6911534,30270-6129,1,Waymo LLC,Waymo,Waymo LLC,2023-07,In-Vehicle (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,25.0,pre
+f9e9b87d440f746,30270-6132,1,Waymo LLC,Waymo,Waymo LLC,2023-07,,Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Daylight,20.0,pre
+1e597bea8a8f186,30412-6280,1,Cruise LLC,Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),Heavy Truck,Proceeding Straight,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,pre
+250a095dea0e0fd,30412-6145,2,Cruise LLC,Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),Non-Motorist: Cyclist,Backing,0,Minor,1,Intersection,Daylight,20.0,pre
+34a2a91e7ebe7b8,30412-6052,1,Cruise LLC,Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),Heavy Truck,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,pre
+350127996a9c99d,30412-6160,2,Cruise LLC,Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,pre
+36eaf89cd2651b4,30412-6275,1,Cruise LLC,Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),Heavy Truck,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,pre
+47d9acb9a1f666d,30412-6278,1,Cruise LLC,Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),Pickup Truck,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,pre
+4a83312a10c2a30,540-6151,2,"General Motors, LLC",Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),Non-Motorist: Cyclist,Backing,0,Minor,1,Intersection,Daylight,20.0,pre
+4cfdaf92efc44d4,30412-6276,1,Cruise LLC,Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),Heavy Truck,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,pre
+558b2f6cb423a8b,30412-6175,2,Cruise LLC,Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),Non-Motorist: Pedestrian,Proceeding Straight,0,Moderate,1,Intersection,Dark - Lighted,25.0,pre
+5b390c5a66d9694,30412-6279,1,Cruise LLC,Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Intersection,Daylight,25.0,pre
+6518984c44dae43,30412-6051,1,Cruise LLC,Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),Heavy Truck,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,pre
+6fe6f968f40e80b,30412-6272,1,Cruise LLC,Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),SUV,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,pre
+8769ad7314aa0a5,30412-6020,1,Cruise LLC,Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),SUV,"Other, see Narrative",0,No Injuries Reported,0,Street,Daylight,25.0,pre
+8e7f82326ba47e0,30412-6139,1,Cruise LLC,Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),Pickup Truck,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,25.0,pre
+9bbcc8e37f34850,30412-6269,1,Cruise LLC,Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Intersection,Daylight,25.0,pre
+a031f7256578809,30412-6167,2,Cruise LLC,Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),Passenger Car,Proceeding Straight,0,Minor,1,Street,Daylight,25.0,pre
+a1a3b76299c95c4,30412-6271,1,Cruise LLC,Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),Pickup Truck,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,pre
+a3b36081dcdb405,30412-6181,1,Cruise LLC,Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),SUV,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,pre
+aae6306629016ce,30412-6158,1,Cruise LLC,Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),Van,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,pre
+bdbef5fb68c771f,30412-6159,2,Cruise LLC,Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),Passenger Car,Stopped,1,Moderate,1,Intersection,Dark - Lighted,25.0,pre
+d01df3691917979,30412-6281,1,Cruise LLC,Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),Pickup Truck,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,25.0,pre
+d52496957ff39de,30412-6277,1,Cruise LLC,Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),Heavy Truck,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,pre
+d8658d11ce22465,30412-6144,3,Cruise LLC,Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),First Responder Vehicle,Proceeding Straight,0,Serious,1,Intersection,Dark - Lighted,20.0,pre
+dddd801cc7734cb,30412-6268,1,Cruise LLC,Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,pre
+e55e0dbe712106f,30412-6180,2,Cruise LLC,Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),Heavy Truck,Proceeding Straight,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,pre
+e96092613d9dd35,30412-6270,1,Cruise LLC,Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),Passenger Car,Making Right Turn,0,Minor,1,Intersection,Daylight,25.0,pre
+f42a0de8300f52e,30412-6282,1,Cruise LLC,Cruise,Cruise LLC,2023-08,Remote (Commercial / Test),SUV,Proceeding Straight,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,pre
+ ,30490-6359,1,"Beep, Inc.",Other,"Beep, Inc.",2023-08,In-Vehicle (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Intersection,Daylight,25.0,pre
+a4139547e5e749b,30792-6114,1,WeRide Corp,Other,WeRide,2023-08,In-Vehicle and Remote (Commercial / Test),Pickup Truck,Parked,1,No Injuries Reported,0,Street,Daylight,0.0,pre
+1760af8f89bba3e,30270-6344,1,Waymo LLC,Waymo,Waymo LLC,2023-08,In-Vehicle (Commercial / Test),Non-Motorist: Cyclist,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,pre
+1a3b3cd2f637988,30270-6343,1,Waymo LLC,Waymo,Waymo LLC,2023-08,In-Vehicle (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,pre
+3cad4d71a6699b8,30270-6340,1,Waymo LLC,Waymo,Waymo LLC,2023-08,In-Vehicle (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,pre
+5e644a30ee794ee,30270-6341,1,Waymo LLC,Waymo,Waymo LLC,2023-08,,"Other, see Narrative",Stopped,1,No Injuries Reported,0,Street,Daylight,0.0,pre
+72e0aa76f6bd9ef,30270-6336,1,Waymo LLC,Waymo,Waymo LLC,2023-08,,SUV,Stopped,1,Minor,1,Street,Dark - Lighted,25.0,pre
+abaaba07ac5d811,30270-6346,1,Waymo LLC,Waymo,Waymo LLC,2023-08,,Heavy Truck,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,pre
+f95b4d1b403e689,30270-6342,1,Waymo LLC,Waymo,Waymo LLC,2023-08,,SUV,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,35.0,pre
+276f98fc839116e,30412-6436,1,Cruise LLC,Cruise,Cruise LLC,2023-09,Remote (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,30.0,transition
+ad9e847d40148e0,30412-6446,1,Cruise LLC,Cruise,Cruise LLC,2023-09,In-Vehicle and Remote (Commercial / Test),Van,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,25.0,transition
+c311790f7d74673,30412-6442,1,Cruise LLC,Cruise,Cruise LLC,2023-09,Remote (Commercial / Test),Heavy Truck,Making Left Turn,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,transition
+f64123facf1cd4d,30412-6447,1,Cruise LLC,Cruise,Cruise LLC,2023-09,Remote (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Intersection,Daylight,25.0,transition
+f868e3683212511,30412-6438,1,Cruise LLC,Cruise,Cruise LLC,2023-09,Remote (Commercial / Test),Heavy Truck,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,transition
+28a50d58f41e81d,30792-6492,1,WeRide Corp,Other,WeRide,2023-09,In-Vehicle (Commercial / Test),SUV,Stopped,1,No Injuries Reported,0,Street,Daylight,30.0,transition
+2b3039c25836235,33495-6725,1,Apollo Autonomous Driving USA,Other,Apollo Autonomous Driving USA,2023-09,In-Vehicle (Commercial / Test),SUV,Changing Lanes,0,No Injuries Reported,0,Street,Daylight,25.0,transition
+04a87b91cfbf9c0,30270-6515,1,Waymo LLC,Waymo,Waymo LLC,2023-09,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,transition
+263ede6c29926f3,30270-6518,1,Waymo LLC,Waymo,Waymo LLC,2023-09,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,transition
+3ff142802a5fce9,30270-6522,2,Waymo LLC,Waymo,Waymo LLC,2023-09,In-Vehicle (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,35.0,transition
+67dc226c776f696,30270-6352,1,Waymo LLC,Waymo,Waymo LLC,2023-09,,Passenger Car,Parked,1,No Injuries Reported,0,Intersection,Dawn / Dusk,25.0,transition
+bc3cf43a88e0c67,30270-6351,1,Waymo LLC,Waymo,Waymo LLC,2023-09,In-Vehicle (Commercial / Test),SUV,Parked,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,transition
+c40fe2d89b827ec,30270-6514,1,Waymo LLC,Waymo,Waymo LLC,2023-09,,Bus,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,20.0,transition
+e002b64f0353456,30270-6405,1,Waymo LLC,Waymo,Waymo LLC,2023-09,,Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,transition
+e262251c73e8b66,30270-6517,1,Waymo LLC,Waymo,Waymo LLC,2023-09,,Heavy Truck,Stopped,1,No Injuries Reported,0,Street,Daylight,20.0,transition
+c50a0a0ffe92c13,30610-6373,1,"Zoox, Inc.",Zoox,Zoox,2023-09,In-Vehicle (Commercial / Test),Van,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,transition
+03f712880e4d552,30412-6617,1,Cruise LLC,Cruise,Cruise LLC,2023-10,Remote (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,transition
+4848631652e9672,30412-6528,2,Cruise LLC,Cruise,Cruise LLC,2023-10,Remote (Commercial / Test),Motorcycle,Proceeding Straight,0,Moderate,1,Street,Dark - Lighted,25.0,transition
+57c001739109f42,30412-6616,1,Cruise LLC,Cruise,Cruise LLC,2023-10,Remote (Commercial / Test),Heavy Truck,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,transition
+84adcad61710498,30412-6598,1,Cruise LLC,Cruise,Cruise LLC,2023-10,Remote (Commercial / Test),Van,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,transition
+8cb088f47f347b4,30412-6395,4,Cruise LLC,Cruise,Cruise LLC,2023-10,Remote (Commercial / Test),Non-Motorist: Pedestrian,Proceeding Straight,0,Serious,1,Intersection,Dark - Lighted,25.0,transition
+a106bab6fdac541,30412-6613,1,Cruise LLC,Cruise,Cruise LLC,2023-10,Remote (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,transition
+dc0129a4cfa3733,30412-6525,1,Cruise LLC,Cruise,Cruise LLC,2023-10,Remote (Commercial / Test),Heavy Truck,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,30.0,transition
+6724ba0b1aa4554,33495-6726,1,Apollo Autonomous Driving USA,Other,Apollo Autonomous Driving USA,2023-10,In-Vehicle (Commercial / Test),"Other, see Narrative",Proceeding Straight,0,No Injuries Reported,0,Intersection,Daylight,25.0,transition
+1cfed656d5eee11,30270-6667,1,Waymo LLC,Waymo,Waymo LLC,2023-10,,Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Street,Dark - Lighted,25.0,transition
+394bad4fc5ff01d,30270-6663,1,Waymo LLC,Waymo,Waymo LLC,2023-10,,Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,25.0,transition
+472852271e2724f,30270-6385,2,Waymo LLC,Waymo,Waymo LLC,2023-10,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Dawn / Dusk,25.0,transition
+6c7bc599068a0e0,30270-6661,1,Waymo LLC,Waymo,Waymo LLC,2023-10,,Pickup Truck,Stopped,1,No Injuries Reported,0,Intersection,Daylight,20.0,transition
+951dadb865d98c2,30270-6665,1,Waymo LLC,Waymo,Waymo LLC,2023-10,In-Vehicle and Remote (Commercial / Test),SUV,Proceeding Straight,0,No Injuries Reported,0,Intersection,Daylight,25.0,transition
+b05fd9ea974ddb2,30270-6666,1,Waymo LLC,Waymo,Waymo LLC,2023-10,,Van,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,transition
+d088b81d0aea602,30270-6529,2,Waymo LLC,Waymo,Waymo LLC,2023-10,In-Vehicle (Commercial / Test),Non-Motorist: Cyclist,Making Right Turn,0,No Injuries Reported,0,Intersection,Daylight,25.0,transition
+f5399b04ffda41f,30270-6662,1,Waymo LLC,Waymo,Waymo LLC,2023-10,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,transition
+6e5f7e8fa9a1fcb,30610-6638,1,"Zoox, Inc.",Zoox,Zoox,2023-10,In-Vehicle (Commercial / Test),SUV,Proceeding Straight,0,No Injuries Reported,0,Street,Dark - Lighted,25.0,transition
+2c723ba2d4b98e0,30270-6579,2,Waymo LLC,Waymo,Waymo LLC,2023-11,,Passenger Car,Proceeding Straight,0,Serious,1,Intersection,Dark - Lighted,25.0,transition
+ee3530ef1c1d0eb,30270-6839,1,Waymo LLC,Waymo,Waymo LLC,2023-11,In-Vehicle (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,transition
+eecbe9408b95fe9,30270-6855,1,Waymo LLC,Waymo,Waymo LLC,2023-11,,Van,Stopped,1,No Injuries Reported,0,Street,Daylight,20.0,transition
+26fbd8338d4072c,30270-7015,1,Waymo LLC,Waymo,Waymo LLC,2023-12,,Heavy Truck,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,post
+3f6bf1a67e188d4,30270-7019,1,Waymo LLC,Waymo,Waymo LLC,2023-12,,Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Street,Dawn / Dusk,25.0,post
+50317ad9488bb18,30270-7006,1,Waymo LLC,Waymo,Waymo LLC,2023-12,,Motorcycle,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,20.0,post
+54f6fdc5f9697d5,30270-7014,1,Waymo LLC,Waymo,Waymo LLC,2023-12,,Passenger Car,Parked,1,No Injuries Reported,0,Street,Daylight,25.0,post
+6f39daec78014c8,30270-7007,1,Waymo LLC,Waymo,Waymo LLC,2023-12,,Heavy Truck,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+a205e2551852d31,30270-6879,1,Waymo LLC,Waymo,Waymo LLC,2023-12,,Passenger Car,Proceeding Straight,0,Minor,1,Intersection,Daylight,25.0,post
+e9fffa5a3e1bdde,30270-7021,1,Waymo LLC,Waymo,Waymo LLC,2023-12,,SUV,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,post
+28fac8141e63339,30270-7071,1,Waymo LLC,Waymo,Waymo LLC,2024-01,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+4433538a5ab5fe9,30270-7162,1,Waymo LLC,Waymo,Waymo LLC,2024-01,,Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,post
+59079bb2dd3325d,30270-7161,1,Waymo LLC,Waymo,Waymo LLC,2024-01,,Bus,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,post
+85bb308f7801ee8,30270-6981,2,Waymo LLC,Waymo,Waymo LLC,2024-01,,Motorcycle,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,post
+a0a1657627490ce,30610-7110,1,"Zoox, Inc.",Zoox,Zoox,2024-01,In-Vehicle (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,20.0,post
+f23a6e25a67b19d,30610-6950,1,"Zoox, Inc.",Zoox,Zoox,2024-01,In-Vehicle (Commercial / Test),SUV,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,20.0,post
+35b627077003d07,30270-7075,2,Waymo LLC,Waymo,Waymo LLC,2024-02,,Non-Motorist: Cyclist,Proceeding Straight,0,Minor,1,Intersection,Daylight,25.0,post
+7cc5701d8d54ecb,30270-7310,1,Waymo LLC,Waymo,Waymo LLC,2024-02,In-Vehicle (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,30.0,post
+9256227b26b1d3e,30270-7315,1,Waymo LLC,Waymo,Waymo LLC,2024-02,,Heavy Truck,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+9efe939f0ad5856,30270-7190,2,Waymo LLC,Waymo,Waymo LLC,2024-02,,Motorcycle,Proceeding Straight,0,No Injuries Reported,0,Intersection,Daylight,25.0,post
+55bb803a6b7193a,30610-7293,1,"Zoox, Inc.",Zoox,Zoox,2024-02,In-Vehicle (Commercial / Test),Bus,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,25.0,post
+89ceac0c6db3833,30610-7292,1,"Zoox, Inc.",Zoox,Zoox,2024-02,In-Vehicle (Commercial / Test),Passenger Car,Making Right Turn,0,No Injuries Reported,0,Intersection,Daylight,25.0,post
+00f3a9cace075f7,30270-7423,1,Waymo LLC,Waymo,Waymo LLC,2024-03,,SUV,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,post
+0f177736731c7b2,30531-7368,1,Transdev Alternative Services,Waymo,Waymo LLC,2024-03,In-Vehicle (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,30.0,post
+10f72ba4931873e,30270-7306,1,Waymo LLC,Waymo,Waymo LLC,2024-03,,Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,post
+3ef8a06dc504e92,30270-7380,2,Waymo LLC,Waymo,Waymo LLC,2024-03,,Passenger Car,Proceeding Straight,0,Minor,1,Street,Daylight,25.0,post
+60a42c20ba1d33e,30270-7538,1,Waymo LLC,Waymo,Waymo LLC,2024-03,,SUV,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+6eefb6c4b33df9d,30270-7523,1,Waymo LLC,Waymo,Waymo LLC,2024-03,In-Vehicle (Commercial / Test),Pickup Truck,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,30.0,post
+72e764bd20c685a,30270-7536,1,Waymo LLC,Waymo,Waymo LLC,2024-03,,SUV,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,post
+907bc37d2fe6e31,30270-7529,1,Waymo LLC,Waymo,Waymo LLC,2024-03,,SUV,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,10.0,post
+92b9116e211750e,30270-7543,1,Waymo LLC,Waymo,Waymo LLC,2024-03,,"Other, see Narrative",Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,25.0,post
+ba294ab6068621d,30270-7525,1,Waymo LLC,Waymo,Waymo LLC,2024-03,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,post
+1bcec164d80d77e,30270-7425,1,Waymo LLC,Waymo,Waymo LLC,2024-04,,Heavy Truck,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,post
+3d0d3a054e0997a,30270-7727,1,Waymo LLC,Waymo,Waymo LLC,2024-04,,Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Intersection,Daylight,20.0,post
+4da91e509f90137,30270-7725,1,Waymo LLC,Waymo,Waymo LLC,2024-04,In-Vehicle (Commercial / Test),Heavy Truck,Backing,0,No Injuries Reported,0,Street,Daylight,20.0,post
+6e2942581c16d45,30270-7728,1,Waymo LLC,Waymo,Waymo LLC,2024-04,,SUV,Stopped,1,No Injuries Reported,0,Parking Lot,Daylight,15.0,post
+8894cbcbca3e974,30270-7726,1,Waymo LLC,Waymo,Waymo LLC,2024-04,,Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Daylight,20.0,post
+a673fcc54f6f312,30270-7722,1,Waymo LLC,Waymo,Waymo LLC,2024-04,,Passenger Car,Stopped,1,Minor,1,Street,Daylight,15.0,post
+a94ca9b253c5105,30270-7573,1,Waymo LLC,Waymo,Waymo LLC,2024-04,,Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,post
+bbc64d97c10bd0b,30270-7724,1,Waymo LLC,Waymo,Waymo LLC,2024-04,,Pickup Truck,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,20.0,post
+ea0749fade5c167,30270-7719,2,Waymo LLC,Waymo,Waymo LLC,2024-04,,Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,post
+eb41f5ed6435ed8,30270-7551,1,Waymo LLC,Waymo,Waymo LLC,2024-04,In-Vehicle (Commercial / Test),Pickup Truck,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,35.0,post
+82ecf2521cd5c8e,30610-7589,2,"Zoox, Inc.",Zoox,Zoox,2024-04,In-Vehicle (Commercial / Test),Motorcycle,Proceeding Straight,0,Minor,1,Intersection,Daylight,25.0,post
+07e810793e23a5b,30270-7935,1,Waymo LLC,Waymo,Waymo LLC,2024-05,,Van,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,post
+0b53c07a7e98af2,30270-7939,1,Waymo LLC,Waymo,Waymo LLC,2024-05,,Van,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,post
+312e30a55809d67,30270-7647,1,Waymo LLC,Waymo,Waymo LLC,2024-05,,Heavy Truck,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+38814d25460b4e9,30270-7934,1,Waymo LLC,Waymo,Waymo LLC,2024-05,,SUV,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+67c67c5cdfab8f9,30270-7938,1,Waymo LLC,Waymo,Waymo LLC,2024-05,,"Other, see Narrative",Unknown,0,No Injuries Reported,0,Street,Daylight,25.0,post
+84a566f93ceec88,30270-7795,2,Waymo LLC,Waymo,Waymo LLC,2024-05,,"Other, see Narrative",Proceeding Straight,0,No Injuries Reported,0,Parking Lot,Daylight,10.0,post
+862890b0bf9fd67,30270-7639,2,Waymo LLC,Waymo,Waymo LLC,2024-05,,Motorcycle,Stopped,1,No Injuries Reported,0,Intersection,Daylight,20.0,post
+8bf3b8dd754b4f8,30270-7718,1,Waymo LLC,Waymo,Waymo LLC,2024-05,,Heavy Truck,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+8ef453320969f45,30270-7631,1,Waymo LLC,Waymo,Waymo LLC,2024-05,,Passenger Car,Making Right Turn,0,No Injuries Reported,0,Intersection,Dawn / Dusk,25.0,post
+95a8632c506fca0,30270-7942,1,Waymo LLC,Waymo,Waymo LLC,2024-05,,Pickup Truck,Proceeding Straight,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,post
+b223e677151596a,30270-7954,1,Waymo LLC,Waymo,Waymo LLC,2024-05,In-Vehicle (Commercial / Test),Animal,Proceeding Straight,0,No Injuries Reported,0,Highway / Freeway,Dark - Not Lighted,65.0,post
+bfa704d30ec76ce,30270-7793,1,Waymo LLC,Waymo,Waymo LLC,2024-05,,Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,post
+bfdc6bed2775421,30270-7813,1,Waymo LLC,Waymo,Waymo LLC,2024-05,,Pickup Truck,Proceeding Straight,0,Minor,1,Street,Dark - Lighted,25.0,post
+ccf5df807abe76c,30270-7950,1,Waymo LLC,Waymo,Waymo LLC,2024-05,,SUV,Stopped,1,No Injuries Reported,0,Street,Daylight,20.0,post
+fb946bdabf49687,30270-7948,2,Waymo LLC,Waymo,Waymo LLC,2024-05,In-Vehicle (Commercial / Test),Passenger Car,Changing Lanes,0,Minor,1,Highway / Freeway,Daylight,65.0,post
+19284fe3327827b,30270-8145,1,Waymo LLC,Waymo,Waymo LLC,2024-06,,Other Fixed Object,Making Left Turn,0,No Injuries Reported,0,Parking Lot,Daylight,15.0,post
+1c677f3bfb5eb28,30270-7882,1,Waymo LLC,Waymo,Waymo LLC,2024-06,,Heavy Truck,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,post
+395270ce46157ae,30270-8152,1,Waymo LLC,Waymo,Waymo LLC,2024-06,,"Other, see Narrative",Proceeding Straight,0,No Injuries Reported,0,Intersection,Daylight,25.0,post
+4d0e5e2a7e91285,30270-7959,1,Waymo LLC,Waymo,Waymo LLC,2024-06,,Passenger Car,Proceeding Straight,0,Moderate,1,Intersection,Dark - Lighted,25.0,post
+5371a715b4855ae,30270-8131,1,Waymo LLC,Waymo,Waymo LLC,2024-06,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,20.0,post
+614b6690f9da766,30270-8150,1,Waymo LLC,Waymo,Waymo LLC,2024-06,,SUV,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+84419d4c22f3fd7,30270-8134,1,Waymo LLC,Waymo,Waymo LLC,2024-06,,First Responder Vehicle,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+856b17069da7478,30270-7839,1,Waymo LLC,Waymo,Waymo LLC,2024-06,,SUV,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,post
+88cda6faf7e7791,30270-8021,2,Waymo LLC,Waymo,Waymo LLC,2024-06,,Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,20.0,post
+88ebc78ffa54a7c,30270-7998,1,Waymo LLC,Waymo,Waymo LLC,2024-06,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,post
+937b4d4b37c47c1,30270-7855,2,Waymo LLC,Waymo,Waymo LLC,2024-06,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,20.0,post
+953c721f42601fc,30270-8127,1,Waymo LLC,Waymo,Waymo LLC,2024-06,,Passenger Car,Parked,1,No Injuries Reported,0,Street,Daylight,25.0,post
+a44514c80a6c2d2,30270-8139,1,Waymo LLC,Waymo,Waymo LLC,2024-06,,Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Intersection,Daylight,25.0,post
+a95a53d3d5c107d,30270-8141,1,Waymo LLC,Waymo,Waymo LLC,2024-06,,Pickup Truck,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+b212103e6d14d86,30270-8130,1,Waymo LLC,Waymo,Waymo LLC,2024-06,,Passenger Car,Changing Lanes,0,No Injuries Reported,0,Street,Daylight,25.0,post
+ca755a883e7d54b,30270-8151,1,Waymo LLC,Waymo,Waymo LLC,2024-06,,SUV,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+0d1a06493f0a3fa,30270-8278,1,Waymo LLC,Waymo,Waymo LLC,2024-07,,Passenger Car,Making Left Turn,0,No Injuries Reported,0,Intersection,Daylight,25.0,post
+1c4aa40a2a04b1a,30270-8200,2,Waymo LLC,Waymo,Waymo LLC,2024-07,,SUV,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,post
+30cdda3761c6785,30270-8402,1,Waymo LLC,Waymo,Waymo LLC,2024-07,,SUV,Stopped,1,No Injuries Reported,0,Street,Daylight,20.0,post
+31a94fb68dac7e0,30270-8385,1,Waymo LLC,Waymo,Waymo LLC,2024-07,,Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Intersection,Daylight,25.0,post
+32e6f43c1ede135,30270-8406,1,Waymo LLC,Waymo,Waymo LLC,2024-07,,SUV,Parked,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,post
+3f05768790632b1,30270-8390,1,Waymo LLC,Waymo,Waymo LLC,2024-07,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+42fcf7b6efdfcc2,30270-8393,1,Waymo LLC,Waymo,Waymo LLC,2024-07,,SUV,Stopped,1,No Injuries Reported,0,Street,Daylight,20.0,post
+46313087c8e64f4,30270-8039,2,Waymo LLC,Waymo,Waymo LLC,2024-07,In-Vehicle (Commercial / Test),Non-Motorist: Cyclist,Stopped,1,Unknown,0,Parking Lot,Daylight,5.0,post
+507ca034d6ef5a6,30270-8386,1,Waymo LLC,Waymo,Waymo LLC,2024-07,,SUV,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,post
+52013c1519577f5,30270-8182,2,Waymo LLC,Waymo,Waymo LLC,2024-07,,Motorcycle,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,post
+569e9de402e0e26,30270-8388,1,Waymo LLC,Waymo,Waymo LLC,2024-07,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,30.0,post
+5c8348bcf998c8b,30270-8266,1,Waymo LLC,Waymo,Waymo LLC,2024-07,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Dark - Not Lighted,25.0,post
+6e41aaf90713a44,30270-8404,1,Waymo LLC,Waymo,Waymo LLC,2024-07,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+83b9060efce12eb,30270-8392,1,Waymo LLC,Waymo,Waymo LLC,2024-07,,Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,25.0,post
+8cafb1314704254,30270-8088,2,Waymo LLC,Waymo,Waymo LLC,2024-07,,SUV,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,post
+91bbdc8e89308e3,30270-8273,1,Waymo LLC,Waymo,Waymo LLC,2024-07,,Bus,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,post
+a8d01f2a05f21f7,30270-8401,1,Waymo LLC,Waymo,Waymo LLC,2024-07,,SUV,Backing,0,No Injuries Reported,0,Street,Dark - Lighted,20.0,post
+c1f6f34ad0dfe4b,30270-8387,1,Waymo LLC,Waymo,Waymo LLC,2024-07,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+e6ab23dde26e260,30270-8389,1,Waymo LLC,Waymo,Waymo LLC,2024-07,,SUV,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,post
+e7bd1ea6542b009,30270-8061,1,Waymo LLC,Waymo,Waymo LLC,2024-07,,Passenger Car,"Other, see Narrative",0,No Injuries Reported,0,Intersection,Dawn / Dusk,25.0,post
+2290df8540c1deb,30610-8373,1,"Zoox, Inc.",Zoox,Zoox,2024-07,In-Vehicle (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+ad0dcca9b823fd2,30610-8201,2,"Zoox, Inc.",Zoox,Zoox,2024-07,In-Vehicle (Commercial / Test),Non-Motorist: Cyclist,Stopped,1,Minor,1,Street,Daylight,25.0,post
+e2bc89b5e8b7784,30610-8377,1,"Zoox, Inc.",Zoox,Zoox,2024-07,In-Vehicle (Commercial / Test),Passenger Car,"Other, see Narrative",0,No Injuries Reported,0,Street,Daylight,25.0,post
+fa872bc0a5be40f,30610-8374,1,"Zoox, Inc.",Zoox,Zoox,2024-07,In-Vehicle (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+0c5c84a13b2a281,30270-8469,2,Waymo LLC,Waymo,Waymo LLC,2024-08,,Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Daylight,15.0,post
+1a4cbd1d95b3d30,30270-8316,2,Waymo LLC,Waymo,Waymo LLC,2024-08,,Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,post
+2c64f8b5a7ca81d,30270-8629,1,Waymo LLC,Waymo,Waymo LLC,2024-08,,Heavy Truck,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+315d56d8e94a952,30270-8623,1,Waymo LLC,Waymo,Waymo LLC,2024-08,,Passenger Car,Parked,1,No Injuries Reported,0,Street,Daylight,15.0,post
+33ab63487102c6a,30270-8621,1,Waymo LLC,Waymo,Waymo LLC,2024-08,,Heavy Truck,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,post
+62ef06dc892e5a3,30270-8615,1,Waymo LLC,Waymo,Waymo LLC,2024-08,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+743a6c677a3a6f2,30270-8618,1,Waymo LLC,Waymo,Waymo LLC,2024-08,,SUV,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+8b14fdebdb542b9,30270-8632,2,Waymo LLC,Waymo,Waymo LLC,2024-08,,Animal,Proceeding Straight,0,No Injuries Reported,0,Street,Dark - Lighted,25.0,post
+954714c0ef93c9b,30270-8600,1,Waymo LLC,Waymo,Waymo LLC,2024-08,,SUV,Stopped,1,No Injuries Reported,0,Street,Dawn / Dusk,25.0,post
+9dfb44fc01a3f64,30270-8633,1,Waymo LLC,Waymo,Waymo LLC,2024-08,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,20.0,post
+a6c3d816cc7ab78,30270-8471,1,Waymo LLC,Waymo,Waymo LLC,2024-08,,Passenger Car,Backing,0,No Injuries Reported,0,Street,Dark - Lighted,25.0,post
+a95fa4a5e326ae5,30270-8610,1,Waymo LLC,Waymo,Waymo LLC,2024-08,,SUV,Backing,0,No Injuries Reported,0,Street,Daylight,25.0,post
+b49f2ebdba44267,30270-8605,1,Waymo LLC,Waymo,Waymo LLC,2024-08,,SUV,Parked,1,No Injuries Reported,0,Street,Daylight,15.0,post
+cf999e76768d191,30270-8616,1,Waymo LLC,Waymo,Waymo LLC,2024-08,,Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,25.0,post
+dc54b81a445d6d0,30270-8356,1,Waymo LLC,Waymo,Waymo LLC,2024-08,,Other Fixed Object,Proceeding Straight,0,No Injuries Reported,0,Parking Lot,Dark - Lighted,25.0,post
+ec16e97ff7ff78c,30270-8601,1,Waymo LLC,Waymo,Waymo LLC,2024-08,,Passenger Car,Parked,1,No Injuries Reported,0,Street,Daylight,25.0,post
+ed90a2780572f50,30270-8625,1,Waymo LLC,Waymo,Waymo LLC,2024-08,,SUV,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,35.0,post
+f0565ea7fcd398a,30270-8444,3,Waymo LLC,Waymo,Waymo LLC,2024-08,,Non-Motorist: Cyclist,Stopped,1,Minor,1,Street,Daylight,25.0,post
+fea7e0ad7519a39,30270-8417,1,Waymo LLC,Waymo,Waymo LLC,2024-08,,Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,post
+0d76f1116bc1065,30270-8882,1,Waymo LLC,Waymo,Waymo LLC,2024-09,,SUV,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,post
+15a0aa27e76139f,30270-8877,1,Waymo LLC,Waymo,Waymo LLC,2024-09,,SUV,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+17a0138cad77b88,30270-8828,2,Waymo LLC,Waymo,Waymo LLC,2024-09,,Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,20.0,post
+18a593a7df9dace,30270-8868,1,Waymo LLC,Waymo,Waymo LLC,2024-09,,SUV,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+1ab108e2dabaab4,30270-8889,1,Waymo LLC,Waymo,Waymo LLC,2024-09,In-Vehicle (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,20.0,post
+23dc208978b7787,30270-8513,1,Waymo LLC,Waymo,Waymo LLC,2024-09,,"Other, see Narrative",Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,25.0,post
+293ddf14bace8f9,30270-8871,2,Waymo LLC,Waymo,Waymo LLC,2024-09,,SUV,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+2c55dc79d01a218,30270-8876,1,Waymo LLC,Waymo,Waymo LLC,2024-09,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+3144060ca1e6ad5,30270-8581,1,Waymo LLC,Waymo,Waymo LLC,2024-09,,SUV,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,post
+365f94d24227920,30270-8884,1,Waymo LLC,Waymo,Waymo LLC,2024-09,,Bus,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,post
+3c8331623772513,30270-8878,1,Waymo LLC,Waymo,Waymo LLC,2024-09,,SUV,Stopped,1,No Injuries Reported,0,Intersection,Daylight,15.0,post
+40b38f5b0665ba7,30270-8869,1,Waymo LLC,Waymo,Waymo LLC,2024-09,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,20.0,post
+4690361713b03eb,30270-8891,1,Waymo LLC,Waymo,Waymo LLC,2024-09,,Heavy Truck,Stopped,1,No Injuries Reported,0,Street,Dawn / Dusk,25.0,post
+4a353641b80a151,30270-8541,1,Waymo LLC,Waymo,Waymo LLC,2024-09,,SUV,Stopped,1,No Injuries Reported,0,Street,Daylight,15.0,post
+67c32c9afb85965,30270-8844,1,Waymo LLC,Waymo,Waymo LLC,2024-09,,Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,post
+68e0af637b798df,30270-8892,1,Waymo LLC,Waymo,Waymo LLC,2024-09,,SUV,Stopped,1,No Injuries Reported,0,Street,Daylight,15.0,post
+7fc8fab318eae00,30270-8514,2,Waymo LLC,Waymo,Waymo LLC,2024-09,,Non-Motorist: Cyclist,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,20.0,post
+9661d6d11d94734,30270-8870,2,Waymo LLC,Waymo,Waymo LLC,2024-09,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,20.0,post
+b44d737d8566e73,30270-8822,1,Waymo LLC,Waymo,Waymo LLC,2024-09,,Passenger Car,Stopped,1,Minor,1,Street,Daylight,35.0,post
+b8ecd318f0d79b8,30270-8639,1,Waymo LLC,Waymo,Waymo LLC,2024-09,,Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,post
+b9c4ac3757b3fa1,30270-8873,2,Waymo LLC,Waymo,Waymo LLC,2024-09,,SUV,Stopped,1,No Injuries Reported,0,Street,Daylight,20.0,post
+bfc20629d54eae2,30270-8827,2,Waymo LLC,Waymo,Waymo LLC,2024-09,,Van,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+c91c64b514e62f5,30270-8863,1,Waymo LLC,Waymo,Waymo LLC,2024-09,In-Vehicle (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,35.0,post
+d03b4dcbf3cd3bd,30270-8880,1,Waymo LLC,Waymo,Waymo LLC,2024-09,In-Vehicle (Commercial / Test),Van,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,post
+d81c6a7d3c2f7e9,30270-8842,2,Waymo LLC,Waymo,Waymo LLC,2024-09,,SUV,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,post
+dcae9422f8bb3d2,30270-8851,2,Waymo LLC,Waymo,Waymo LLC,2024-09,,Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,20.0,post
+de321c956ec5a61,30270-8875,1,Waymo LLC,Waymo,Waymo LLC,2024-09,,Van,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+df322c129346f66,30270-8685,2,Waymo LLC,Waymo,Waymo LLC,2024-09,,Non-Motorist: Cyclist,Parked,1,Unknown,0,Street,Dark - Lighted,25.0,post
+e1f17288c6c20ca,30270-8885,1,Waymo LLC,Waymo,Waymo LLC,2024-09,,SUV,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+ed1e98a150df5af,30270-8687,1,Waymo LLC,Waymo,Waymo LLC,2024-09,,Heavy Truck,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+f1f769709b16a09,30270-8888,1,Waymo LLC,Waymo,Waymo LLC,2024-09,,Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Daylight,15.0,post
+083988c1ea33958,30270-8933,1,Waymo LLC,Waymo,Waymo LLC,2024-10,,Van,Stopped,1,No Injuries Reported,0,Parking Lot,"Other, see Narrative",4.0,post
+0afbe0209c6ceb2,30270-9004,1,Waymo LLC,Waymo,Waymo LLC,2024-10,,SUV,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,40.0,post
+12cf8b6660b49bc,30270-9110,2,Waymo LLC,Waymo,Waymo LLC,2024-10,,Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Daylight,15.0,post
+144c52c5ef2a2ee,30270-8943,1,Waymo LLC,Waymo,Waymo LLC,2024-10,,Passenger Car,Making Right Turn,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,post
+1943991c8c4e1e9,30270-9097,1,Waymo LLC,Waymo,Waymo LLC,2024-10,,Heavy Truck,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,25.0,post
+1f2bee64088ae54,30270-8982,2,Waymo LLC,Waymo,Waymo LLC,2024-10,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+240a151c45d4bda,30270-9177,1,Waymo LLC,Waymo,Waymo LLC,2024-10,,Animal,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,25.0,post
+2abc9b4faef00d9,30270-8968,2,Waymo LLC,Waymo,Waymo LLC,2024-10,,SUV,Stopped,1,Serious,1,Street,Daylight,25.0,post
+312ced3d6dc57f8,30270-8979,3,Waymo LLC,Waymo,Waymo LLC,2024-10,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+3d916b63bbc2e6d,30270-9098,1,Waymo LLC,Waymo,Waymo LLC,2024-10,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,20.0,post
+498f8f9667fb6da,30270-9112,1,Waymo LLC,Waymo,Waymo LLC,2024-10,,SUV,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+5495e0dccac8dca,30270-8940,3,Waymo LLC,Waymo,Waymo LLC,2024-10,,Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,post
+7c2668762eb5efa,30270-9189,1,Waymo LLC,Waymo,Waymo LLC,2024-10,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,post
+83f223e7f8775af,30270-9183,1,Waymo LLC,Waymo,Waymo LLC,2024-10,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,post
+8cee75711cb9227,30270-8781,1,Waymo LLC,Waymo,Waymo LLC,2024-10,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,20.0,post
+9600255bf152048,30270-9175,1,Waymo LLC,Waymo,Waymo LLC,2024-10,,Pickup Truck,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+970d86ec5425b21,30270-9176,1,Waymo LLC,Waymo,Waymo LLC,2024-10,,SUV,Making Left Turn,0,No Injuries Reported,0,Street,Dawn / Dusk,25.0,post
+98ebb610c5d4696,30270-9140,1,Waymo LLC,Waymo,Waymo LLC,2024-10,,SUV,Proceeding Straight,0,No Injuries Reported,0,Intersection,Daylight,25.0,post
+9c8f0e8f37ada10,30270-9186,1,Waymo LLC,Waymo,Waymo LLC,2024-10,,SUV,Proceeding Straight,0,No Injuries Reported,0,Street,Dark - Lighted,20.0,post
+a85bce110d12bb8,30270-9187,1,Waymo LLC,Waymo,Waymo LLC,2024-10,,Van,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,25.0,post
+acfaefbc0abe2a9,30270-8966,1,Waymo LLC,Waymo,Waymo LLC,2024-10,,Passenger Car,Making Left Turn,0,No Injuries Reported,0,Street,Dark - Lighted,35.0,post
+b04a870b2f0c106,30270-9188,1,Waymo LLC,Waymo,Waymo LLC,2024-10,,SUV,Stopped,1,No Injuries Reported,0,Street,Daylight,15.0,post
+b705a460b540023,30270-9171,1,Waymo LLC,Waymo,Waymo LLC,2024-10,,SUV,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+c24139a7601a604,30270-9179,1,Waymo LLC,Waymo,Waymo LLC,2024-10,,SUV,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+c26aa8dbe1df084,30270-9099,1,Waymo LLC,Waymo,Waymo LLC,2024-10,,Passenger Car,Parked,1,No Injuries Reported,0,Street,Daylight,25.0,post
+c362e6f27301e05,30270-9172,1,Waymo LLC,Waymo,Waymo LLC,2024-10,,Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,20.0,post
+d501e7edc4b411b,30270-9127,1,Waymo LLC,Waymo,Waymo LLC,2024-10,,Pickup Truck,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,post
+d84a74415abe495,30270-9125,1,Waymo LLC,Waymo,Waymo LLC,2024-10,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+d86b5e4edebab1b,30270-9014,2,Waymo LLC,Waymo,Waymo LLC,2024-10,,Passenger Car,Changing Lanes,0,Minor,1,Street,Daylight,25.0,post
+f5e9cbd9caedfc5,30270-9100,1,Waymo LLC,Waymo,Waymo LLC,2024-10,,SUV,Parked,1,No Injuries Reported,0,Street,Daylight,25.0,post
+f868890e4cda7fe,30270-8908,1,Waymo LLC,Waymo,Waymo LLC,2024-10,,Heavy Truck,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+fd33b37b7e1cb0f,30270-8769,1,Waymo LLC,Waymo,Waymo LLC,2024-10,,Heavy Truck,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,post
+1e1418541038c4a,30610-8956,2,"Zoox, Inc.",Zoox,Zoox,2024-10,In-Vehicle (Commercial / Test),Non-Motorist: Other,Making Left Turn,0,Minor,1,Intersection,Daylight,25.0,post
+98652889cf9795e,30610-9138,1,"Zoox, Inc.",Zoox,Zoox,2024-10,In-Vehicle (Commercial / Test),Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,25.0,post
+04f0625614ddc1f,30270-9230,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,Heavy Truck,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,post
+05eea377fd3577c,30270-9341,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,SUV,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+0cc12230f0d8e74,30270-9170,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,post
+1b0b9c7c0f0fd3e,30270-9433,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,SUV,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,post
+1e65d32d7f5c338,30270-9420,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Unknown,Daylight,25.0,post
+2caa209d0035cbf,30270-9419,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,First Responder Vehicle,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,25.0,post
+3331a0e83bf5d6b,30270-9413,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,SUV,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,post
+374a5d196baa2b0,30270-9426,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,Passenger Car,Making Left Turn,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,post
+39a93421ace6d3a,30270-9403,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,Van,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,post
+3c898937838a65b,30270-9061,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,SUV,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,20.0,post
+42bd8857d12bc86,30270-9412,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,25.0,post
+504836ad1f3cbe3,30270-9428,1,Waymo LLC,Waymo,Waymo LLC,2024-11,In-Vehicle (Commercial / Test),"Other, see Narrative",Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,post
+63c7bf55f1e5a60,30270-9401,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+71f056b0e3d848a,30270-9421,1,Waymo LLC,Waymo,Waymo LLC,2024-11,In-Vehicle (Commercial / Test),"Other, see Narrative",Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+741b347496c3d7a,30270-9402,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,post
+76ce49ec3a7e78b,30270-9408,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+7b23fd753461e68,30270-9414,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,Pickup Truck,Parked,1,No Injuries Reported,0,Street,Daylight,25.0,post
+88fee3da7cf9b45,30270-9374,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,SUV,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,post
+98de3a7d413af67,30270-9269,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,post
+99b93d3b166fa30,30270-9167,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,"Other, see Narrative",Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+9d4d9db5fcf01ef,30270-9156,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,post
+9f977db3b261187,30270-9343,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,post
+a9a6be32fcd2e72,30270-9373,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,Bus,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+af33da497d070af,30270-9350,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,SUV,Parked,1,No Injuries Reported,0,Street,Daylight,25.0,post
+cab2fa2cbb583cf,30270-9229,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+d5467fe65a028e3,30270-9429,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,Passenger Car,Parked,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,post
+e5a2e417751e7a9,30270-9376,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,"Other, see Narrative",Proceeding Straight,0,Minor,1,Street,Daylight,20.0,post
+ed5d298f9a73ee7,30270-9418,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,SUV,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,post
+ee7e9be4e651ad9,30270-9437,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,SUV,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,20.0,post
+f53c6133138c165,30270-9407,1,Waymo LLC,Waymo,Waymo LLC,2024-11,,Bus,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,post
+f54df4d20d34fd6,30270-9039,2,Waymo LLC,Waymo,Waymo LLC,2024-11,,Pickup Truck,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,post
+17f7075fd502f19,30270-9568,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,outside
+191bbc2d74c32d0,30270-9580,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,Heavy Truck,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,outside
+194ef6a5b3c3a9d,30270-9572,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,outside
+21b81cebac44141,30270-9558,1,Waymo LLC,Waymo,Waymo LLC,2024-12,In-Vehicle (Commercial / Test),Passenger Car,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,20.0,outside
+2480c0e06ee89ea,30270-9285,2,Waymo LLC,Waymo,Waymo LLC,2024-12,,"Other, see Narrative",Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,outside
+2e0f431011fd2cd,30270-9582,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,Heavy Truck,Parked,1,No Injuries Reported,0,Street,Daylight,15.0,outside
+2e89fe082d7ab74,30270-9575,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,Heavy Truck,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,outside
+31ac0a533520455,30270-9486,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,25.0,outside
+3da96f8886d3136,30270-9570,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,SUV,Parked,1,No Injuries Reported,0,Street,Daylight,25.0,outside
+41320a9363bd12f,30270-10004,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,Passenger Car,Parked,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,outside
+44ad2cb21ceeeb6,30270-9602,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,25.0,outside
+4db12d984f0a923,30270-9587,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,Pickup Truck,Proceeding Straight,0,No Injuries Reported,0,Street,Dark - Lighted,25.0,outside
+51fddeccedd918b,30270-9391,2,Waymo LLC,Waymo,Waymo LLC,2024-12,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,20.0,outside
+5573d5c651733e4,30270-9583,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,Passenger Car,Proceeding Straight,0,Minor,1,Street,Daylight,25.0,outside
+58c062c6cb6bb5a,30270-9539,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,"Other, see Narrative",Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,25.0,outside
+59d825b3a1c8604,30270-9553,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,SUV,Stopped,1,No Injuries Reported,0,Street,Dawn / Dusk,25.0,outside
+62f0dc7503b9379,30270-9590,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,SUV,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,30.0,outside
+62f5ffb1da321a9,30270-9459,2,Waymo LLC,Waymo,Waymo LLC,2024-12,,Non-Motorist: Other,Proceeding Straight,0,Minor,1,Intersection,Daylight,25.0,outside
+631e6e051bb302a,30270-9682,2,Waymo LLC,Waymo,Waymo LLC,2024-12,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,outside
+6b2846e5734f96b,30270-9566,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,Other Fixed Object,Proceeding Straight,0,No Injuries Reported,0,Street,Dark - Lighted,35.0,outside
+6dc120e4f68c6d6,30270-9546,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,Passenger Car,Making Left Turn,0,No Injuries Reported,0,Street,Daylight,15.0,outside
+7aaa5befcfe5542,30270-9534,2,Waymo LLC,Waymo,Waymo LLC,2024-12,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,20.0,outside
+88117eda2bc6d2d,30270-9586,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,Heavy Truck,Stopped,1,No Injuries Reported,0,Street,Dawn / Dusk,25.0,outside
+8eab3135244b7da,30270-9579,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,Bus,Stopped,1,No Injuries Reported,0,Street,Daylight,20.0,outside
+902679e9b0927cd,30270-9312,2,Waymo LLC,Waymo,Waymo LLC,2024-12,,Non-Motorist: Other,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,outside
+964c14e41d84e5a,30270-9389,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,Passenger Car,Parked,1,No Injuries Reported,0,Street,Dark - Lighted,20.0,outside
+9c7c76d68622f2c,30270-9592,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,Passenger Car,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,outside
+a14083800a8a655,30270-9601,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Daylight,15.0,outside
+a39c4350c3a87c8,30270-9333,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,Bus,Stopped,1,No Injuries Reported,0,Street,Dark - Lighted,20.0,outside
+a4770372ceb27d6,30270-9295,2,Waymo LLC,Waymo,Waymo LLC,2024-12,,Non-Motorist: Cyclist,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,outside
+b25aab026ca32bd,30270-9507,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,Pickup Truck,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,outside
+bd466c870547afe,30270-9334,2,Waymo LLC,Waymo,Waymo LLC,2024-12,,Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Daylight,25.0,outside
+bf412edd8c909c1,30270-9388,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,Passenger Car,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,25.0,outside
+d504caa3104fdd6,30270-9540,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,Passenger Car,Parked,1,No Injuries Reported,0,Street,Daylight,25.0,outside
+e2b6c219520915c,30270-9564,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,SUV,Stopped,1,No Injuries Reported,0,Street,Daylight,25.0,outside
+e5989c0c5a1aece,30270-9595,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,Pickup Truck,Stopped,1,No Injuries Reported,0,Street,Daylight,20.0,outside
+ef022148e6892b5,30270-9545,1,Waymo LLC,Waymo,Waymo LLC,2024-12,,Passenger Car,Stopped,1,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,outside
+f3f7d49a496c366,30270-9454,2,Waymo LLC,Waymo,Waymo LLC,2024-12,In-Vehicle (Commercial / Test),Heavy Truck,"Other, see Narrative",0,No Injuries Reported,0,Intersection,Daylight,25.0,outside
+fc07e1236c3e5d3,30270-9326,2,Waymo LLC,Waymo,Waymo LLC,2024-12,,Van,Proceeding Straight,0,No Injuries Reported,0,Street,Daylight,20.0,outside
+4ed140efb7c8341,30610-9578,1,"Zoox, Inc.",Zoox,Zoox,2024-12,"Other, see Narrative",SUV,Proceeding Straight,0,No Injuries Reported,0,Intersection,Dark - Lighted,25.0,outside
