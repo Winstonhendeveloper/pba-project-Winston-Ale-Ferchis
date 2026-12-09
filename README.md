@@ -15,6 +15,7 @@ This project examines the change in robotaxi safety outcomes following Cruise's 
 
 ## Repository Structure
 README.md: Project overview
+DATA_CLEAN: Cleaned datasets.
 
 ## Data Sources
 
