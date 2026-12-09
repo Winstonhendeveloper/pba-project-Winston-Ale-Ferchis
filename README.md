@@ -1,13 +1,13 @@
 # pba-project-Robotaxi-Winston-Ale-Ferchis
 
-#Team Members:
+##Team Members:
 - Winston Chen
 - Alejandra Vergara / 115077450
 - Fernando Vielman / 114065423
 
-#After Cruise: How Did Robotaxi Crash Rates in San Francisco Change Once One Operator Left?
+##After Cruise: How Did Robotaxi Crash Rates in San Francisco Change Once One Operator Left?
 
-#Research Question
+##Research Question
 
 Did the robotaxi crash rate per million miles in San Francisco change in the year after Cruise's driverless permits were suspended on October 24, 2023? Did this change differ from the trend in citywide human-driven crashes?
 
@@ -15,7 +15,7 @@ This project examines the change in robotaxi safety outcomes following Cruise's 
 #Repository Structure
 README.md: Project overview
 
-#Data Sources
+##Data Sources
 
 California Public Utilities Commission – Autonomous Vehicle Programs
 
@@ -23,6 +23,6 @@ NHTSA – Standing General Order Crash Reporting
 
 DataSF – Traffic Crashes Resulting in Injury
 
-#Reproducibility
+##Reproducibility
 
 The analysis and visualizations were conducted using the datasets and code available in this repository.
